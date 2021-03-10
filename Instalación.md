@@ -1,0 +1,7 @@
+### Pasos de instalación
+
+1. xxx
+2. xxx
+3. xxx
+
+luego `npm install`
